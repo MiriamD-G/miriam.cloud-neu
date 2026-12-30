@@ -64,6 +64,8 @@
     display: grid;
     grid-template-columns: 1fr 1fr 1fr 1fr;
   }
+
+
   @media (min-width: 700px) {
     section  {
       margin: 0 50px;

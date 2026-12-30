@@ -1,0 +1,203 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 97.02 99.43">
+  <style>
+    circle { fill: #ffff80; }
+    line {
+      fill: none;
+      stroke: rgba(255, 77, 184, 0.3);
+      stroke-linecap: round;
+      stroke-width: 2px;
+    }
+    /* Kleiner Kreis bekommt eigene Farbe */
+    #nodeSmall { fill: #9ecb83; }
+  </style>
+
+  <g id="canvas">
+    <g>
+      <circle cx="25.33" cy="11" r="5" />
+    <circle id="node2" cx="48.27" cy="11.81" r="5" />
+    <circle cx="76.46" cy="12.09" r="5" />
+    <circle cx="11" cy="35.15" r="5" />
+    <circle cx="35.78" cy="35.22" r="5" />
+    <circle cx="64.2" cy="36.69" r="5" >  
+      <animate attributeName="cx" dur="4s" repeatCount="indefinite" values="64.2;70;64.2"/>
+      <animate attributeName="cy" dur="4s" repeatCount="indefinite" values="36.69;30;36.69"/>
+    </circle>
+    <circle cx="86.02" cy="37.85" r="5" />
+    <circle cx="26.87" cy="61.25" r="5" >
+     <animate attributeName="cx" dur="4s" repeatCount="indefinite" values="26.87;40;26.87"/>
+      <animate attributeName="cy" dur="4s" repeatCount="indefinite" values="61.25;55;61.25"/>
+    </circle>
+
+    <circle cx="50.66" cy="62.5" r="5">
+        <animate attributeName="cx" dur="4s" repeatCount="indefinite" values="50.66;70;50.66"/>
+      <animate attributeName="cy" dur="4s" repeatCount="indefinite" values="62.5;40;62.5"/>
+    </circle>
+
+    <circle cx="73.56" cy="60.57" r="5" >
+      <animate attributeName="cx" dur="4s" repeatCount="indefinite" values="73.56;78;73.56"/>
+      <animate attributeName="cy" dur="4s" repeatCount="indefinite" values="60.57;56;60.57"/> 
+    </circle>
+
+    <circle cx="14" cy="85.79" r="5" >    
+      <animate attributeName="cx" dur="4s" repeatCount="indefinite" values="14;22;14"/>
+      <animate attributeName="cy" dur="4s" repeatCount="indefinite" values="85.79;78;85.79"/>
+    </circle>
+
+    <circle cx="36.81" cy="85.14" r="5">
+      <animate attributeName="cx" dur="4s" repeatCount="indefinite" values="36.81; 50; 36.81"/>
+      <animate attributeName="cy" dur="4s" repeatCount="indefinite" values="85.14;65;85.14"/>
+    </circle>
+
+    <circle cx="61.35" cy="88.43" r="5"  >
+      <animate attributeName="cx" dur="4s" repeatCount="indefinite" values="61.35; 66; 61.35"/>
+      <animate attributeName="cy" dur="4s" repeatCount="indefinite" values="88.43;73;88.43"/>
+    </circle>
+    <circle cx="85.53" cy="84.9" r="5" />
+</g>
+
+
+    <line x1="25.33" y1="11" x2="48.27" y2="11.81" />
+
+    <line x1="25.33" y1="11" x2="35.78" y2="35.22" />
+
+    <line x1="25.33" y1="11" x2="11" y2="35.15" />
+
+    <line x1="48.27" y1="11.81" x2="76.46" y2="12.09" />
+
+    <line x1="48.27" y1="11.81" x2="64.2" y2="36.69" >
+      <animate attributeName="x2" dur="4s" repeatCount="indefinite" values="64.2;70;64.2"/>
+      <animate attributeName="y2" dur="4s" repeatCount="indefinite" values="36.69;30;36.69"/>
+     </line>
+
+    <line x1="48.27" y1="11.81" x2="35.78" y2="35.22" />
+
+    <line x1="76.46" y1="12.09" x2="86.02" y2="37.85" />
+
+    <line x1="76.46" y1="12.09" x2="64.2" y2="36.69" >
+      <animate attributeName="x2" dur="4s" repeatCount="indefinite" values="64.2;70;64.2"/>
+      <animate attributeName="y2" dur="4s" repeatCount="indefinite" values="36.69;30;36.69"/>
+    </line>
+
+    <line x1="11" y1="35.15" x2="35.78" y2="35.22" />
+
+    <line x1="11" y1="35.15" x2="26.87" y2="61.25" >
+      <animate attributeName="x2" dur="4s" repeatCount="indefinite" values="26.87;40;26.87"/>
+      <animate attributeName="y2" dur="4s" repeatCount="indefinite" values="61.25;55;61.25"/> 
+    </line>
+
+    <line x1="35.78" y1="35.22" x2="64.2" y2="36.69" >
+      <animate attributeName="x2" dur="4s" repeatCount="indefinite" values="64.2;70;64.2"/>
+      <animate attributeName="y2" dur="4s" repeatCount="indefinite" values="36.69;30;36.69"/> 
+    </line>
+    
+    <line x1="35.78" y1="35.22" x2="26.87" y2="61.25" >
+      <animate attributeName="x2" dur="4s" repeatCount="indefinite" values="26.87;40;26.87"/>
+      <animate attributeName="y2" dur="4s" repeatCount="indefinite" values="61.25;55;61.25"/> 
+    </line>
+
+    <line x1="35.78" y1="35.22" x2="50.66" y2="62.5" >
+      <animate attributeName="x2" dur="4s" repeatCount="indefinite" values="50.66;70;50.66"/>
+      <animate attributeName="y2" dur="4s" repeatCount="indefinite" values="62.5;40;62.5"/> 
+    </line>
+    
+    <line x1="64.2" y1="36.69" x2="86.02" y2="37.85" >
+      <animate attributeName="x1" dur="4s" repeatCount="indefinite" values="64.2;70;64.2"/>
+      <animate attributeName="y1" dur="4s" repeatCount="indefinite" values="36.69;30;36.69"/> 
+    </line>
+
+    <line x1="64.2" y1="36.69" x2="50.66" y2="62.5" >
+      <animate attributeName="x1" dur="4s" repeatCount="indefinite" values="64.2;70;64.2"/>
+      <animate attributeName="y1" dur="4s" repeatCount="indefinite" values="36.69;30;36.69"/> 
+       <animate attributeName="x2" dur="4s" repeatCount="indefinite" values="50.66;70;50.66"/>
+      <animate attributeName="y2" dur="4s" repeatCount="indefinite" values="62.5;40;62.5"/> 
+    </line>
+
+    <line x1="64.2" y1="36.69" x2="73.56" y2="60.57" >
+      <animate attributeName="x1" dur="4s" repeatCount="indefinite" values="64.2;70;64.2"/>
+      <animate attributeName="y1" dur="4s" repeatCount="indefinite" values="36.69;30;36.69"/> 
+      <animate attributeName="x2" dur="4s" repeatCount="indefinite" values="73.56;78;73.56"/>
+      <animate attributeName="y2" dur="4s" repeatCount="indefinite" values="60.57;56;60.57"/> 
+    </line>
+
+    <line x1="86.02" y1="37.85" x2="73.56" y2="60.57" >
+      <animate attributeName="x2" dur="4s" repeatCount="indefinite" values="73.56;78;73.56"/>
+      <animate attributeName="y2" dur="4s" repeatCount="indefinite" values="60.57;56;60.57"/>
+    </line>
+
+     <line x1="26.87" y1="61.25" x2="50.66" y2="62.5" >
+       <animate attributeName="x2" dur="4s" repeatCount="indefinite" values="50.66;70;50.66"/>
+      <animate attributeName="y2" dur="4s" repeatCount="indefinite" values="62.5;40;62.5"/>
+     <animate attributeName="x1" dur="4s" repeatCount="indefinite" values="26.87;40;26.87"/>
+      <animate attributeName="y1" dur="4s" repeatCount="indefinite" values="61.25;55;61.25"/> 
+    </line>
+
+    <line x1="26.87" y1="61.25" x2="36.81" y2="85.14"  >     
+      <animate attributeName="x2" dur="4s" repeatCount="indefinite" values="36.81; 50; 36.81"/>
+      <animate attributeName="y2" dur="4s" repeatCount="indefinite" values="85.14;65;85.14"/> 
+      <animate attributeName="x1" dur="4s" repeatCount="indefinite" values="26.87;40;26.87"/>
+      <animate attributeName="y1" dur="4s" repeatCount="indefinite" values="61.25;55;61.25"/> 
+    </line>
+    
+    <line x1="26.87" y1="61.25" x2="14" y2="85.79" >
+      <animate attributeName="x1" dur="4s" repeatCount="indefinite" values="26.87;40;26.87"/>
+      <animate attributeName="y1" dur="4s" repeatCount="indefinite" values="61.25;55;61.25"/>
+      <animate attributeName="x2" dur="4s" repeatCount="indefinite" values="14;22;14"/>
+      <animate attributeName="y2" dur="4s" repeatCount="indefinite" values="85.79;78;85.79"/>
+    </line>
+
+     <line x1="50.66" y1="62.5" x2="73.56" y2="60.57" >
+       <animate attributeName="x1" dur="4s" repeatCount="indefinite" values="50.66;70;50.66"/>
+      <animate attributeName="y1" dur="4s" repeatCount="indefinite" values="62.5;40;62.5"/>
+      <animate attributeName="x2" dur="4s" repeatCount="indefinite" values="73.56;78;73.56"/>
+      <animate attributeName="y2" dur="4s" repeatCount="indefinite" values="60.57;56;60.57"/>
+    </line>
+
+     <line x1="50.66" y1="62.5" x2="36.81" y2="85.14" >
+       <animate attributeName="x1" dur="4s" repeatCount="indefinite" values="50.66;70;50.66"/>
+      <animate attributeName="y1" dur="4s" repeatCount="indefinite" values="62.5;40;62.5"/>
+      <animate attributeName="x2" dur="4s" repeatCount="indefinite" values="36.81; 50; 36.81"/>
+      <animate attributeName="y2" dur="4s" repeatCount="indefinite" values="85.14;65;85.14"/>
+    </line>
+
+     <line x1="50.66" y1="62.5" x2="61.35" y2="88.43" >
+       <animate attributeName="x1" dur="4s" repeatCount="indefinite" values="50.66;70;50.66"/>
+      <animate attributeName="y1" dur="4s" repeatCount="indefinite" values="62.5;40;62.5"/>
+      <animate attributeName="x2" dur="4s" repeatCount="indefinite" values="61.35; 66; 61.35"/>
+      <animate attributeName="y2" dur="4s" repeatCount="indefinite" values="88.43;73;88.43"/>
+    </line>
+
+    <line x1="73.56" y1="60.57" x2="85.53" y2="84.9" >
+      <animate attributeName="x1" dur="4s" repeatCount="indefinite" values="73.56;78;73.56"/>
+      <animate attributeName="y1" dur="4s" repeatCount="indefinite" values="60.57;56;60.57"/>
+    </line>
+
+    <line x1="73.56" y1="60.57" x2="61.35" y2="88.43" >
+      <animate attributeName="x1" dur="4s" repeatCount="indefinite" values="73.56;78;73.56"/>
+      <animate attributeName="y1" dur="4s" repeatCount="indefinite" values="60.57;56;60.57"/>
+      <animate attributeName="x2" dur="4s" repeatCount="indefinite" values="61.35; 66; 61.35"/>
+      <animate attributeName="y2" dur="4s" repeatCount="indefinite" values="88.43;73;88.43"/>
+    </line>
+
+    <line x1="14" y1="85.79" x2="36.81" y2="85.14" >
+      <animate attributeName="x1" dur="4s" repeatCount="indefinite" values="14;22;14"/>
+      <animate attributeName="y1" dur="4s" repeatCount="indefinite" values="85.79;78;85.79"/>
+      <animate attributeName="x2" dur="4s" repeatCount="indefinite" values="36.81; 50; 36.81"/>
+      <animate attributeName="y2" dur="4s" repeatCount="indefinite" values="85.79;65;85.79"/>
+    </line>
+
+    <line x1="36.81" y1="85.14" x2="61.35" y2="88.43"  >
+      <animate attributeName="x1" dur="4s" repeatCount="indefinite" values="36.81; 50; 36.81"/>
+      <animate attributeName="y1" dur="4s" repeatCount="indefinite" values="85.14;65;85.14"/>
+      <animate attributeName="x2" dur="4s" repeatCount="indefinite" values="61.35; 66; 61.35"/>
+      <animate attributeName="y2" dur="4s" repeatCount="indefinite" values="88.43;73;88.43"/>
+    </line>
+
+    <line x1="61.35" y1="88.43" x2="85.53" y2="84.9">
+      <animate attributeName="x1" dur="4s" repeatCount="indefinite" values="61.35; 66; 61.35"/>
+      <animate attributeName="y1" dur="4s" repeatCount="indefinite" values="88.43;73;88.43"/>
+    </line>
+  </g>
+
+
+</svg>
